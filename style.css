@@ -1,0 +1,41 @@
+.vb-logo{
+  height: 150px;
+  weight: 150px;
+  margin: 50px;
+  margin-left: 100px;
+}
+
+.tg-logo{
+  height: 150px;
+  weight: 150px;
+  margin: 50px;
+  margin-left: 100px;
+}
+
+h1{
+  margin: 30px;
+  background: linear-gradient(100deg, green, white, deepskyblue);
+  background-size: 1000% 1000%;
+  
+  animation: BG 5s ease infinite;
+}
+
+h3{
+  margin: 30px;
+  background: linear-gradient(100deg, green, white, deepskyblue);
+  background-size: 1000% 1000%;
+  animation: BG 5s ease infinite;
+}
+
+body{
+  background: linear-gradient(100deg, red, blueviolet, blue);
+  background-size: 1000% 1000%;
+  
+  animation: BG 10s ease infinite;
+}
+
+@keyframes BG{
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
